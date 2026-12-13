@@ -37,4 +37,3 @@ if __name__ == "__main__":
     server = ThreadingHTTPServer(("0.0.0.0", 8080), RequestHandler)
     print(f"Serving version {APP_VERSION} on port 8080")
     server.serve_forever()
-

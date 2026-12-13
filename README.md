@@ -96,4 +96,3 @@ The script does not edit .env. Compose still reads that file according to its no
 - Send deployment notifications.
 - Check multiple application endpoints.
 - Explore a blue-green deployment strategy.
-

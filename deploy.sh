@@ -264,4 +264,3 @@ if ! write_state "$NEW_IMAGE"; then
 fi
 
 printf 'Deployment succeeded: %s is healthy on host port %s.\n' "$NEW_IMAGE" "$HOST_PORT"
-
