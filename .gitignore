@@ -1,0 +1,6 @@
+.deploy-state
+.deploy-state.tmp.*
+.env
+__pycache__/
+*.py[cod]
+
